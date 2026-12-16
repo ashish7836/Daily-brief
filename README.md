@@ -186,3 +186,24 @@ stamped in the panel, and the air-quality reading is the CPCB AQI at the time st
 
 This is a compiled digest, not original reporting: the facts belong to the publications named on each
 card.
+
+---
+
+## Publishing this repository
+
+The site is plain static HTML at the repository root — no build step, no dependencies. Any static
+host serves it as committed, and `index.html` is the front door.
+
+**Cloudflare Pages (recommended).** In the Cloudflare dashboard, *Workers & Pages* → *Create* →
+*Pages* → *Connect to Git*, pick `ashish7836/Daily-brief`, leave the framework as *None* and the
+build command empty; `wrangler.toml` in this repository already sets `pages_build_output_dir = "."`.
+The project publishes at `https://daily-brief.pages.dev`, and every push to `main` redeploys it —
+so each new day's digest goes live on its own. From a terminal the same deploy is
+`npx wrangler pages deploy . --project-name daily-brief`.
+
+**GitHub Pages.** *Settings* → *Pages* → *Source: Deploy from a branch* → branch `main`, folder `/`.
+On a private repository this needs a paid plan, so make the repository public first if you are on the
+free tier. The site then publishes at `https://ashish7836.github.io/Daily-brief/`.
+
+`_headers` sets a nosniff and referrer policy for every path and a short cache window for the HTML
+files; neither host needs it, but both honour it.

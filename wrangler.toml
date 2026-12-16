@@ -1,0 +1,9 @@
+# Cloudflare Pages configuration for Today's Brief.
+# The site is plain static HTML at the repository root, so there is no build step:
+# every file here is served exactly as committed.
+name = "daily-brief"
+pages_build_output_dir = "."
+
+# Deploy either by connecting this repository in the Cloudflare dashboard
+# (Workers & Pages -> Create -> Pages -> Connect to Git) or from a terminal with:
+#   npx wrangler pages deploy . --project-name daily-brief
