@@ -141,6 +141,29 @@ neighbouring beat to reach a count. No two cards may share a headline or an arti
 asserts in the build script so a duplicate fails the build instead of shipping. Where several cards
 come from one roundup page, only the first carries the link.
 
+**Story-level dedupe, not wording-level.** Two cards about the same event, the same company and the
+same figure are one story, even when two publications word the headline differently — key each card on
+its named entities plus the number it carries (company, programme or person, and the rupee, dollar,
+percentage or count), compare that key across all 35 beats, and where a story appears twice keep the
+stronger publication and drop the other. Assert it in the build beside the headline and URL checks.
+
+**Publisher tier.** Card institutional releases, the sector trade press and named news publications. A
+blog, content farm, aggregator or re-stamper — Inshorts, AK&M, TeqBlogs, Archynewsy, PortNews, Seoulz,
+East Asia Brief, Zero One, Aeronews Global, StartupFeed, Realtynmore and anything of that kind — is
+carded only where a named news publication or the company itself corroborates it, and then the byline
+is that publication or the company, never the aggregator. A long tail of outlets that appear once is
+not coverage; it is where the stale and the reworded get in.
+
+**Event-date check, not page-date.** A card is kept only if the event it reports happened inside the
+window. The date stamped on the page is not evidence: aggregators, syndication mirrors and content
+farms re-stamp old articles with today's date. Read the story's own date and its own facts, and drop
+anything whose event falls outside the window however fresh the page looks.
+
+**No carry-forward.** A story already carried in an earlier day's digest is not repeated. Card it
+again only if something genuinely new happened inside this window, and then the headline leads with
+what is new; otherwise leave it out entirely. Keep the previous day's headlines to hand and check
+each day's cards against them before the build.
+
 **Links.** Record the exact article URL for every card and anchor the byline only to the article
 actually read; never anchor to a homepage, section listing or index page, never invent, shorten or
 reconstruct a URL, never show a raw URL as text. Every card names a real publication and the item's
@@ -198,9 +221,11 @@ The News section uses the design's news-card container for both its India and it
 4. The same cards in all three files: same headlines, summaries, sources and dates.
 5. Each file's stylesheet and script match its reference character for character, one script element
    per block, in order.
-6. No duplicated headline or URL; balanced `<div>` tags; no leftovers from any worked example; no
-   citation marker, visible raw URL, placeholder or unfilled row; a non-empty global block in every
-   beat.
+6. No duplicated headline or URL and no two cards on the same event; no story repeated from the
+   previous day's digest; no card from a blog, aggregator or re-stamped page that a named publication
+   did not corroborate; no card whose event falls outside the window; balanced `<div>` tags; no
+   leftovers from any worked example; no citation marker, visible raw URL, placeholder or unfilled
+   row; a non-empty global block in every beat.
 7. All five board panels filled from a sourced figure for the run's date, Brent included.
 8. The coverage ledger was written before the build — 35 beats, the number of dated items each beat's
    feeds listed and the number of cards carried — and the delivered count per beat matches it. No
