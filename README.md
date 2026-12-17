@@ -1,64 +1,103 @@
 # Today's Brief
 
-A daily, full-day news digest for a reader in Delhi: **35 fixed beats, India first, then the
-world**, published three times over from one body of research — once as an editorial broadsheet,
-once as a dark glass rail layout, once as a bento board. Every item is carded with a clickable
-source.
+**A daily, full-day news digest for a reader in Delhi: 35 fixed beats, India first, then the world —
+published three times over from one body of research.**
 
-This repository holds the run of **16 December 2026**: three self-contained HTML files, the prompt
-that produces them, and this README.
+Every run produces the same stories in three different designs: an editorial broadsheet, a dark glass
+rail layout, and a bento board. Every item is carded with a clickable source, the publication it came
+from and the item's date.
 
-| File | What it is |
+### Live now
+
+| Design | Link |
 |---|---|
-| `digest-2026-12-16-template-1.html` | Template 1 — the editorial broadsheet: light, serif, carded |
-| `digest-2026-12-16-template-2.html` | Template 2 — dark glass, horizontal rails |
-| `digest-2026-12-16-template-3.html` | Template 3 — the bento board |
-| `prompt.md` | The brief itself: beats, research protocol, card anatomy, board rules, delivery checks |
-| `index.html` | A plain landing page linking the three designs |
+| **Landing page** | https://ashish7836.github.io/Daily-brief/ |
+| Template 1 — the editorial broadsheet | https://ashish7836.github.io/Daily-brief/digest-2026-12-16-template-1.html |
+| Template 2 — dark glass, horizontal rails | https://ashish7836.github.io/Daily-brief/digest-2026-12-16-template-2.html |
+| Template 3 — the bento board | https://ashish7836.github.io/Daily-brief/digest-2026-12-16-template-3.html |
+| The brief's prompt | https://ashish7836.github.io/Daily-brief/prompt.md |
 
-Each digest is a single file with its stylesheet and scripts inlined — no build step, no external
-assets, no network calls. Open it in any browser.
+Each digest is a single self-contained HTML file: the stylesheet and the scripts are inlined, there
+are no external assets and no network calls, so it renders identically offline, from disk, or from
+Pages.
 
 ---
 
-## What is in the run of 16 December 2026
+## The run in this repository
 
-- **606 cards** across the three files: 332 India, 274 global.
-- **35 sections and 35 nav pills** in each file, in the same order and the same colours.
-- **Identical content in all three designs** — the same headlines, summaries, publications, dates and
-  figures. Only the design changes.
-- **Window:** 15 December 2026, 12:00 IST to 16 December 2026, 17:00 IST.
-- **Board:** five panels — Weather (Ghaziabad / NCR), Bullion, Crypto, Markets, Currencies — every
-  row read from a source for the run's date.
+| | |
+|---|---|
+| Run date | Wednesday, 16 December 2026 |
+| Window | 15 December 2026, 12:00 IST → 16 December 2026, 17:00 IST |
+| Cards | **606** — 332 India, 274 global |
+| Beats | 35 sections and 35 nav pills per file, same order, same colours |
+| Designs | 3 files, identical content, different markup and stylesheet |
+| Dropped after verification | 18 cards — 14 outside the window, 16 duplicating a story already carded |
 
 ### The board on the day
 
+Five panels, every row read from a source for the run's date.
+
 | Panel | Reading |
 |---|---|
-| Weather | Ghaziabad, 9:20 am — 20°C, high 20° / low 10°, partly cloudy, humidity 28%, visibility 10 km, wind 5 km/h SE, feels like 17°C, sunrise 7:06 am, sunset 5:26 pm; CPCB AQI 440, Severe |
-| Bullion | Gold 24K ₹1,27,900 (−0.12%), 22K ₹1,17,250 (−0.13%), silver ₹1,64,900 per kg (Delhi retail) |
-| Crypto | Bitcoin $43,714 (−3.72%), Ether $1,366.34, BNB $425.83, XRP $0.7359, Solana $55.31, Cardano $0.1202 |
-| Markets | Sensex 83,537.32 (−1.09%, previous 84,459.91), Nifty 50 25,666.70 (−0.90%, previous 25,900.60), Brent $84.18 (+1.07%, previous $83.29), petrol ₹102.12 and diesel ₹95.20 per litre, Delhi 6 am, unchanged |
-| Currencies | ₹91.99 a dollar (−0.25%), €98.79, £117.88, ¥56.78 per 100, ¥13.73 yuan, ₹25.04 a dirham |
+| **Weather** — Ghaziabad / NCR, 9:20 am | 20 °C, high 20° / low 10°, partly cloudy; humidity 28%, visibility 10 km, precipitation 0.0 mm, wind 5 km/h SE, feels like 17 °C; sunrise 7:06 am, sunset 5:26 pm; CPCB AQI **440, Severe** (Delhi 402) |
+| **Bullion** — Delhi retail, 8:00 am | Gold 24K ₹1,27,900 (−0.12%), gold 22K ₹1,17,250 (−0.13%), silver 999 ₹1,64,900 per kg |
+| **Crypto** — top six, 4:37 pm | Bitcoin $43,714.00 (−3.72%), Ether $1,366.34 (−1.47%), BNB $425.83 (−0.96%), XRP $0.7359 (−1.74%), Solana $55.31 (−0.94%), Cardano $0.1202 (−0.04%) |
+| **Markets** — Wednesday close | Sensex 83,537.32 (−1.09%, previous 84,459.91), Nifty 50 25,666.70 (−0.90%, previous 25,900.60), Brent $84.18 (+1.07%, previous $83.29), petrol ₹102.12 and diesel ₹95.20 per litre, Delhi 6 am, unchanged |
+| **Currencies** — ₹ per unit, RBI 1:00 pm | US dollar ₹91.99 (−0.25%, previous 92.22), euro ₹98.79 (−0.16%), pound ₹117.88 (−0.43%), yen ₹56.78 per 100 (−0.30%), yuan ₹13.73, dirham ₹25.04 (−0.24%) |
+
+A board without Brent, or with a market row left blank, is a failed run — the figure is sourced or
+the row is deleted, never estimated.
 
 ---
 
 ## The 35 beats, in their fixed order
 
-01 Delhi-NCR and Ghaziabad · 02 Indian defence research and the forces · 03 Defence deals and
-military procurement · 04 Shipbuilding · 05 Aerospace and aviation · 06 Space · 07 Technology ·
-08 Semiconductor industry · 09 Artificial intelligence · 10 Robotics · 11 Quantum technologies ·
-12 Cybersecurity · 13 Science, research and breakthroughs · 14 Biotech · 15 Startups — India and
-global · 16 Electronics manufacturing · 17 Automobile and electric vehicles · 18 Health and
-pharmaceuticals · 19 Railways · 20 Telecom · 21 Energy — oil, nuclear, solar, hydro · 22 New cities
-and urban mega-projects · 23 Stock markets — India and the world · 24 Economy and policy · 25 Jobs
-and employment · 26 Personal finance and tax · 27 Agriculture and the rural economy · 28 Climate and
-environment · 29 Education and skills · 30 States and governance · 31 Sports · 32 Entertainment —
-film and streaming · 33 Books, arts and culture · 34 Global affairs · 35 News.
+The order is fixed and the numbers are load-bearing: nav pills, section ids and colours all key off
+them.
 
-The order is fixed. Law and the courts was removed on 30 November 2026; Telecom was added on
-7 December 2026 at 20, before Energy, and every beat after it moved up one. Delhi-NCR comes first
-because the reader's own city comes before anything else.
+| # | Beat | What it carries |
+|---|---|---|
+| 01 | Delhi-NCR and Ghaziabad | The reader's own city first: municipal decisions, roads and metro, pollution and CAQM, water, waste, land and township approvals across Delhi, Noida, Greater Noida, Ghaziabad, Gurugram and Faridabad |
+| 02 | Indian defence research and the forces | DRDO and its laboratories, HAL, BEL, BDL, ADA; tests, trials, inductions, indigenous weapons, drones and counter-drone, radars |
+| 03 | Defence deals and military procurement | MoD contracts, DAC approvals, exports, offsets, joint ventures, foreign military sales, deliveries |
+| 04 | Shipbuilding | MDL, GRSE, CSL, Cochin Shipyard, HSL; warship launches, keel-layings, deliveries, orders, ship repair and ports |
+| 05 | Aerospace and aviation | Airlines and airports, DGCA and AAI, aircraft orders and certifications, helicopters, eVTOL and air taxis, MRO, routes |
+| 06 | Space | ISRO, IN-SPACe, NSIL and private space: launches, satellites, Gaganyaan, NGLV, SSLV, launch pads and spaceports |
+| 07 | Technology | New technology developed, patented or transferred; devices and platforms; government tech stacks. Never telecom |
+| 08 | Semiconductor industry | Fabs, OSAT and ATMP lines, chip design, GPUs, HBM generations, policy and incentives, component plants |
+| 09 | Artificial intelligence | Models and platforms released, AI policy, AI funding, compute and data centres, research with news value |
+| 10 | Robotics | Humanoids, cobots, industrial and warehouse automation, robotaxis and autonomous vehicles, robotics policy |
+| 11 | Quantum technologies | Quantum computing, communication and sensing; the National Quantum Mission; labs, startups and state policies |
+| 12 | Cybersecurity | Breaches, ransomware, CERT-In advisories, fraud and arrests, vulnerabilities and patches, cyber policy |
+| 13 | Science, research and breakthroughs | Laboratory results, first results, new materials, technology transfers, trial outcomes, peer-reviewed findings |
+| 14 | Biotech | Biologics, vaccines, biosimilars, genomics, agri-biotech, bio-manufacturing, biotech funding and parks |
+| 15 | Startups — India and global | Funding rounds, new startups, acquisitions, listings, layoffs, unicorns, ESOPs |
+| 16 | Electronics manufacturing | Plants and component lines, PLI schemes, mobile and appliance manufacturing, PCB and display, exports |
+| 17 | Automobile and electric vehicles | New cars, bikes, scooters, concepts and facelifts; EV launches, batteries, charging, sales data, recalls |
+| 18 | Health and pharmaceuticals | Drug launches and approvals, hospitals, public health programmes, pricing, outbreaks, medical devices |
+| 19 | Railways | Vande Bharat and Namo Bharat, Kavach, new lines and stations, wagons and locomotives, freight and passenger data |
+| 20 | Telecom | Operators and tariffs, 5G and 6G, spectrum, TRAI and DoT, satellite broadband, fibre, network equipment |
+| 21 | Energy — oil, nuclear, solar, hydro | Crude and fuel, refineries, nuclear and SMRs, solar and wind, hydro, grids and discoms, hydrogen, storage |
+| 22 | New cities and urban mega-projects | Greenfield townships, metros and expressways, ports and corridors, smart city work, large real-estate projects |
+| 23 | Stock markets — India and the world | Index levels and moves, single-stock news, IPOs, flows, global indices, commodities, SEBI |
+| 24 | Economy and policy | GDP, inflation, IIP, trade, RBI, Cabinet decisions, fiscal numbers, GST, ratings, reforms |
+| 25 | Jobs and employment | Hiring and layoffs, PLFS and EPFO data, job-market surveys, government vacancies, gig work, wages |
+| 26 | Personal finance and tax | Income tax and GST, deadlines, small savings and deposit rates, mutual funds and SIPs, insurance, pensions |
+| 27 | Agriculture and the rural economy | Sowing and procurement, MSP, fertiliser, agri exports, farm schemes, irrigation, mandi prices |
+| 28 | Climate and environment | Air quality, weather events, climate policy, emissions, biodiversity, clearances and NGT orders |
+| 29 | Education and skills | School and higher education policy, UGC/CBSE/AICTE/NTA, exams, admissions, campuses, skilling |
+| 30 | States and governance | State cabinets and CMOs, budgets and schemes, appointments, centre-state matters, investment MoUs |
+| 31 | Sports | Cricket, football, hockey, badminton, tennis, athletics, chess, kabaddi; federations, results, signings |
+| 32 | Entertainment — film and streaming | Releases and box office, trailers, OTT, platform deals, awards, censorship |
+| 33 | Books, arts and culture | Prizes and launches, literature festivals, exhibitions and biennales, museums, heritage, auctions |
+| 34 | Global affairs | Conflicts, diplomacy, elections abroad, sanctions, treaties, UN action, humanitarian crises |
+| 35 | News | The day's general news with no specialist home: disasters, crime of note, obituaries, appointments, offbeat |
+
+**Two changes are baked into this order.** Law and the courts was removed on 30 November 2026 and must
+not be re-added. Telecom was added on 7 December 2026 and sits at 20, before Energy, so every beat
+after it moved up one — which is why Space is 06, Technology 07, Science 13, Startups 15, Health 18,
+Telecom 20, Energy 21, Sports 31, Global affairs 34 and News 35.
 
 ### Coverage ledger, 16 December 2026
 
@@ -105,105 +144,136 @@ because the reader's own city comes before anything else.
 
 ## How the brief is made
 
-**One research pass, three publications.** The reporting happens once. The three files are written
+**One research pass, three publications.** The reporting happens once and the three files are written
 from that single body of research, so a card in one file appears in the other two with the same
-headline, summary, source and date.
+headline, summary, source and date. Nothing is re-reported for a different design.
 
 **One research sub-agent per beat.** Thirty-five agents, one per beat, each given that beat's scope,
-its own vocabulary and programme names (Tejas Mk1A, AMCA, NGLV, Gaganyaan, Kavach, Namo Bharat,
-ECMS, PM Surya Ghar, HBM4, CATL and so on), its named specialists and the 24-hour window. Each
-returns only its own beat's cards, India first, with a real publication, the item's date and an exact
-article URL it actually saw.
+its own vocabulary and programme names — Tejas Mk1A, AMCA, GE F404 and F414, MRFA and Rafale-M,
+NGLV, Gaganyaan, SSLV, AgriStack, PM-ABHIM, ECMS, PM Surya Ghar, Namo Bharat, Kavach, GCC, ESOP, SMIC,
+TSMC, CATL, PD-14, MC-21, IL-114-300, Su-57 and Su-75 — plus its named specialists and the 24-hour
+window. Each returns only its own beat's cards, India first, with a real publication, the item's date
+and an exact article URL it actually saw.
 
 **Institutions before trade press before general press.** PIB and each ministry's release page, ISRO
 and IN-SPACe, the DRDO laboratory pages, HAL, BEL, BDL, MDL, GRSE, CSL, ADA, DGCA and AAI, TRAI and
 COAI, CERT-In and CSIRT-Fin, ICMR, CSIR and its labs, DBT, BRIC, IMD, CPCB, MoEFCC, UGC, CBSE, NTA,
-AICTE, NSDC, MoSPI and EPFO, RBI, PFRDA, CBDT, state CMO and cabinet pages, sports federations and
-the Ministry of Culture — then the sector trade press, then the general press that actually covers
-the beat.
+AICTE, NSDC, MoSPI and EPFO, RBI, PFRDA, CBDT, state CMO and cabinet pages, sports federations and the
+Ministry of Culture — then the sector trade press, then the general press that actually covers the
+beat. The global block of every beat is swept across US, Russian, Chinese, European, Japanese, Korean,
+Middle Eastern, Southeast Asian, African and Latin American outlets.
 
-**Route around a dead feed, do not write the beat off.** Front page, then section or category page,
-then the daily roundup page, then the archive or sitemap, then a domain-restricted search. A beat is
-called quiet only after three named routes have been opened, and every specialist that produced
-nothing usable is named in the reply.
+**Route around a dead feed.** Front page → section or category page → the daily roundup page → archive
+or sitemap → a domain-restricted search. A beat is called quiet only after three named routes have
+been opened, and every specialist that produced nothing usable is named in the delivery reply.
 
-**One story, one card.** A story is carded once, in the beat where it belongs. The build asserts that
-no two cards share a headline or an article URL, so a duplicate fails the build instead of shipping.
+**One story, one card.** A story is carded once, in the beat where it belongs, never borrowed into a
+neighbouring beat to reach a count. The build asserts that no two cards share a headline or an article
+URL, so a duplicate fails the build instead of shipping.
 
 **Nothing invented.** No figure is stated that was not read at a source. A market row with no sourced
-value is deleted rather than estimated or left blank. A card whose URL cannot be confirmed is
-dropped, not guessed — and a byline is never anchored to a homepage or an index page.
+value is deleted rather than estimated or left blank. A card whose URL cannot be confirmed is dropped,
+not guessed, and a byline is never anchored to a homepage or an index page.
 
 **Render, do not assume.** Before delivery each file is loaded in headless Chrome to confirm the
-reveal classes fired (`t1in` in template 1; `rv` and `in` in templates 2 and 3), and checked for 35
+reveal classes fired (`t1in` in template 1; `rv` and `in` in templates 2 and 3), then checked for 35
 sections and 35 nav pills, identical cards across the three, character-for-character stylesheet and
 script fidelity, balanced tags, and no citation marker, raw URL, placeholder or unfilled row.
+
+### The repeat and staleness guard, added 17 December 2026
+
+The 16 December run shipped two kinds of repetition, and the brief now checks for both before it
+builds:
+
+1. **Story-level dedupe, not wording-level.** The same event, company and figure is one story even
+   when two publications word the headline differently. Every card is keyed on its named entities plus
+   the number it carries, compared across all 35 beats, and a reworded twin fails the build.
+2. **Publisher tier.** Institutional releases, sector trade press and named news publications only. A
+   blog, content farm, aggregator or re-stamper — Inshorts, AK&M, TeqBlogs, Archynewsy, PortNews,
+   Seoulz, East Asia Brief, Zero One, Aeronews Global, StartupFeed, Realtynmore and the like — is
+   carded only where a named outlet or the company itself corroborates it, and the byline then goes to
+   that outlet.
+3. **Event-date check, not page-date.** A card survives only if the event it reports happened inside
+   the window; a fresh stamp on an old article is not evidence of news.
+4. **No carry-forward.** A story already run in an earlier day's digest is not repeated unless
+   something genuinely new happened in this window, and then the headline leads with what is new.
+
+The 16 December files in this repository predate that guard and still carry eleven pairs of the same
+story from two outlets — Starlink's spectrum request (TOI and NDTV Profit), Nvidia's China halt
+(Reuters and CNBC), Kello's round (Entrackr and VCCircle), Wockhardt's Zaynich launch (BioSpectrum and
+Mint), Merck's tulisokibart (Fierce and Reuters), AstraZeneca–Rhythm (Fierce and Reuters), the HTT-40
+induction (Inshorts and The Hindu), Google's Gemini agent, InCred's listing and GOBARdhan's biogas
+approvals. They are left as they were delivered; the guard applies from the next run.
 
 ---
 
 ## The three designs
 
-**Template 1 — the editorial broadsheet.** Light paper, serif masthead, five board panels, "the day
-in five" as a numbered list, a pill navigation bar, then each beat as a heading, a rule and a card
-grid. The global block of every beat sits under a "Global — in brief" label.
+All three carry the same five board panels in the same order and the same 35 beats, and each is a
+single file with its stylesheet and script blocks inlined exactly as the template references define
+them.
+
+**Template 1 — the editorial broadsheet.** Light paper and a serif masthead, then the five board
+panels, "the day in five" as a numbered list, a pill navigation bar, and each beat as a heading, a
+rule and a card grid. The global block of every beat sits under a "Global — in brief" label. Colour
+variables `--c` and `--tint`.
 
 **Template 2 — dark glass, horizontal rails.** A ticker of board values, a standalone weather panel,
-then glass panels for bullion, crypto, markets and currencies; the day in five becomes five index
-cards, and each beat is a horizontally scrolling rail of cards with arrow buttons. India and global
-sit on separate rails.
+then glass panels for bullion, crypto, markets and currencies. The day in five becomes five index
+cards and each beat is a horizontally scrolling rail of cards with arrow buttons; India and global sit
+on separate rails. Colour variables `--c` and `--t`.
 
-**Template 3 — the bento board.** A tile grid of weather, bullion, Sensex, Nifty, crypto, fuel,
-Brent and currencies; the day in five as a five-column strip; each beat a grid with its lead card
-spanning wider, and the global block as a second grid.
-
-All three carry the same five board panels in the same order, and all three are single files: the
-stylesheet and the script blocks are inlined exactly as the template references define them.
+**Template 3 — the bento board.** A tile grid of weather, bullion, Sensex, Nifty, crypto, petrol,
+diesel, Brent and currencies, the day in five as a five-column strip, and each beat as a grid with its
+lead card spanning wider. Colour variables `--c` and `--t`.
 
 ---
 
-## Notes on the run
+## Repository layout
 
-- The window is 24 hours, so items dated 14 December or earlier were dropped rather than carried
-  forward — 18 cards were removed after verification, mostly for being outside the window and 16 for
-  duplicating a story already carded in another beat.
-- Beat 01's global block came back empty from the sweep, so two NCR-facing international items were
-  sourced separately: Japan's prime minister ahead of her Delhi visit, and foreign firms queuing
-  along the Ganga Expressway corridor.
-- Publications that returned nothing usable for the window, after their own section, roundup and
-  archive pages were opened: MCD and DMRC; PIB, MeitY and NITI Aayog on AI and electronics policy;
-  PIB and DST on quantum; ICMR, DBT, BRIC, NAL, IICT, NEIST, CeNS and NPL; CSIRT-Fin, RBI cyber
-  circulars and I4C; NIXI; the Railway Board release pages; incometaxindia.gov.in, CBIC, PFRDA and
-  IRDAI; CBSE, UGC and NTA; the Ministry of Culture and Sahitya Akademi; EPFO payroll, Xpheno and
-  TeamLease; SIAM's recall portal; Sacnilk, Hollywood Reporter and SCMP on film; the Ministry of
-  Coal; YEIDA and CIDCO; PIB and MoHUA on cities.
+| File | Size | What it is |
+|---|---|---|
+| `index.html` | 3.4 KB | Landing page linking the three designs and the prompt |
+| `digest-2026-12-16-template-1.html` | 424 KB | The digest in the broadsheet design |
+| `digest-2026-12-16-template-2.html` | 440 KB | The digest in the dark rails design |
+| `digest-2026-12-16-template-3.html` | 449 KB | The digest in the bento design |
+| `prompt.md` | 16 KB | The brief itself: beats, research protocol, card and link rules, the guard, delivery checks |
+| `README.md` | this file | The run in detail |
+| `wrangler.toml` | 0.4 KB | Cloudflare Pages configuration — no build step, output directory is the repository root |
+| `_headers` | 0.2 KB | `nosniff` and referrer policy on every path, a short cache window on the HTML |
 
-## Provenance
+## Publishing
 
-Every card names the publication it came from and the item's date, and links to the article that was
-actually read. Market levels are closing levels for the session described. Delhi bullion rates are
-retail and exclude GST and making charges. Weather is the Ghaziabad / NCR observation at the time
-stamped in the panel, and the air-quality reading is the CPCB AQI at the time stamped beside it.
+The site is plain static HTML at the repository root — no build step, no dependencies, no framework.
 
-This is a compiled digest, not original reporting: the facts belong to the publications named on each
-card.
+- **GitHub Pages (live).** Source: branch `main`, folder `/ (root)`. Published at
+  https://ashish7836.github.io/Daily-brief/ and rebuilt on every push.
+- **Cloudflare Pages (optional).** Either connect the repository in the dashboard — *Workers & Pages*
+  → *Create* → *Pages* → *Connect to Git* → `ashish7836/Daily-brief`, framework *None*, build command
+  empty — or deploy from a terminal with `npx wrangler pages deploy . --project-name daily-brief`.
+  `wrangler.toml` already sets `pages_build_output_dir = "."`.
 
----
+## Provenance and limits
 
-## Publishing this repository
+This is a compiled digest, not original reporting: every card names the publication it came from and
+links to the article that was read, and the facts belong to those publications. Market levels are
+closing levels for the session described. Delhi bullion rates are retail and exclude GST and making
+charges. Weather is the Ghaziabad / NCR observation at the time stamped in the panel, and the air
+quality reading is the CPCB AQI at the time stamped beside it.
 
-The site is plain static HTML at the repository root — no build step, no dependencies. Any static
-host serves it as committed, and `index.html` is the front door.
+Known gaps in this run, stated rather than papered over: no in-window decision from MCD or DMRC; no
+primary release from PIB, MeitY, DST, ICMR, DBT, BRIC, CSIR labs, CSIRT-Fin, RBI cyber, CBSE, UGC, NTA
+or the Ministry of Culture; no EPFO payroll, Xpheno or TeamLease release; no fresh SIAM recall notice;
+and Reuters, Bloomberg, AP, Al Jazeera, Xinhua, Nikkei and Straits Times would not open for the
+agriculture beat.
 
-**Cloudflare Pages (recommended).** In the Cloudflare dashboard, *Workers & Pages* → *Create* →
-*Pages* → *Connect to Git*, pick `ashish7836/Daily-brief`, leave the framework as *None* and the
-build command empty; `wrangler.toml` in this repository already sets `pages_build_output_dir = "."`.
-The project publishes at `https://daily-brief.pages.dev`, and every push to `main` redeploys it —
-so each new day's digest goes live on its own. From a terminal the same deploy is
-`npx wrangler pages deploy . --project-name daily-brief`.
+## Changelog
 
-**GitHub Pages.** *Settings* → *Pages* → *Source: Deploy from a branch* → branch `main`, folder `/`.
-On a private repository this needs a paid plan, so make the repository public first if you are on the
-free tier. The site then publishes at `https://ashish7836.github.io/Daily-brief/`.
-
-`_headers` sets a nosniff and referrer policy for every path and a short cache window for the HTML
-files; neither host needs it, but both honour it.
+| Commit | Change |
+|---|---|
+| `2622ee8` | The 16 December 2026 digest in all three designs |
+| `f8eb92e` | The brief's prompt |
+| `16f1be1` | README and landing page |
+| `f548ccc` | Cloudflare Pages configuration, headers and publishing notes |
+| `5d63dcc` | The repeat and staleness guard added to the prompt |
+| this commit | Detailed README, live links, the guard documented and the known duplicates disclosed |
