@@ -21,6 +21,17 @@ Each digest is a single self-contained HTML file: the stylesheet and the scripts
 are no external assets and no network calls, so it renders identically offline, from disk, or from
 Pages.
 
+### Screenshots
+
+Captured from the live Pages site at 1280 × 900, after the reveal animations settled.
+
+| | |
+|---|---|
+| **Landing page** — the front door to the three designs | ![Landing page](screenshots/landing.png) |
+| **Template 1** — the editorial broadsheet: masthead, the five board panels, currencies | ![Template 1](screenshots/template-1.png) |
+| **Template 2** — dark glass: the board ticker, the standalone weather panel, the glass panels | ![Template 2](screenshots/template-2.png) |
+| **Template 3** — the bento board: weather tile, bullion, Sensex, Nifty, crypto, fuel, Brent, currencies | ![Template 3](screenshots/template-3.png) |
+
 ---
 
 ## The run in this repository
@@ -241,6 +252,7 @@ lead card spanning wider. Colour variables `--c` and `--t`.
 | `README.md` | this file | The run in detail |
 | `wrangler.toml` | 0.4 KB | Cloudflare Pages configuration — no build step, output directory is the repository root |
 | `_headers` | 0.2 KB | `nosniff` and referrer policy on every path, a short cache window on the HTML |
+| `screenshots/` | 4 PNGs, 460 KB | Landing page and the three designs, captured at 1280 × 900 from the live site |
 
 ## Publishing
 
